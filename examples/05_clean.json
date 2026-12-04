@@ -1,0 +1,62 @@
+{
+  "host_id": "ok-05",
+  "releases": [
+    {
+      "record_id": "R1",
+      "version": "v1",
+      "effective_at": "2026-11-05T00:00:00Z",
+      "artifacts": [
+        {
+          "name": "svc.conf",
+          "sha256": "bbeebd879e1dff6918546dc0c179fdde505f2a21591c9a9c96e36b054ec5af83"
+        }
+      ]
+    }
+  ],
+  "deliveries": [
+    {
+      "record_id": "D1",
+      "delivery_id": "dlv-1",
+      "version": "v1",
+      "received_at": "2026-11-05T00:02:00Z",
+      "artifacts": [
+        {
+          "name": "svc.conf",
+          "sha256": "bbeebd879e1dff6918546dc0c179fdde505f2a21591c9a9c96e36b054ec5af83"
+        }
+      ]
+    }
+  ],
+  "starts": [
+    {
+      "record_id": "S1",
+      "process": "svc",
+      "started_at": "2026-11-05T00:05:00Z",
+      "stopped_at": null,
+      "params": {}
+    }
+  ],
+  "log_events": [
+    {
+      "record_id": "E1",
+      "at": "2026-11-05T00:05:05Z",
+      "process": "svc",
+      "kind": "hash_verified",
+      "name": "svc.conf",
+      "sha256": "bbeebd879e1dff6918546dc0c179fdde505f2a21591c9a9c96e36b054ec5af83"
+    }
+  ],
+  "log_coverage": [
+    {
+      "record_id": "C1",
+      "process": "svc",
+      "from": "2026-11-05T00:05:00Z",
+      "to": "2026-11-05T00:30:00Z",
+      "source": "journald"
+    }
+  ],
+  "analysis_window": {
+    "from": "2026-11-05T00:00:00Z",
+    "to": "2026-11-05T00:25:00Z"
+  }
+}

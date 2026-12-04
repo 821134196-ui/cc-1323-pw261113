@@ -1,0 +1,56 @@
+{
+  "host_id": "cache-03",
+  "releases": [
+    {
+      "record_id": "R1",
+      "version": "v1",
+      "effective_at": "2026-11-03T00:00:00Z",
+      "artifacts": [
+        {
+          "name": "cache.conf",
+          "sha256": "5c62e091b8c0565f1bafad0dad5934276143ae2ccef7a5381e8ada5b1a8d26d2"
+        }
+      ]
+    },
+    {
+      "record_id": "R2",
+      "version": "v2",
+      "effective_at": "2026-11-03T00:30:00Z",
+      "artifacts": [
+        {
+          "name": "cache.conf",
+          "sha256": "4ae81572f06e1b88fd5ced7a1a000945432e83e1551e6f721ee9c00b8cc33260"
+        }
+      ]
+    }
+  ],
+  "deliveries": [
+    {
+      "record_id": "D1",
+      "delivery_id": "dlv-1",
+      "version": "v2",
+      "received_at": "2026-11-03T00:35:00Z",
+      "artifacts": [
+        {
+          "name": "cache.conf",
+          "sha256": "4ae81572f06e1b88fd5ced7a1a000945432e83e1551e6f721ee9c00b8cc33260"
+        }
+      ]
+    }
+  ],
+  "starts": [
+    {
+      "record_id": "S1",
+      "process": "cache",
+      "started_at": "2026-11-03T00:15:00Z",
+      "stopped_at": null,
+      "params": {}
+    }
+  ],
+  "log_events": [],
+  "log_coverage": [],
+  "analysis_window": {
+    "from": "2026-11-03T00:00:00Z",
+    "to": "2026-11-03T01:00:00Z"
+  }
+}

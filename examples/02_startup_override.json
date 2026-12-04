@@ -1,0 +1,78 @@
+{
+  "host_id": "db-02",
+  "releases": [
+    {
+      "record_id": "R1",
+      "version": "v1",
+      "effective_at": "2026-11-02T00:00:00Z",
+      "artifacts": [
+        {
+          "name": "db.conf",
+          "sha256": "4b68ab3847feda7d6c62c1fbcbeebfa35eab7351ed5e78f4ddadea5df64b8015"
+        }
+      ]
+    },
+    {
+      "record_id": "R2",
+      "version": "v2",
+      "effective_at": "2026-11-02T00:20:00Z",
+      "artifacts": [
+        {
+          "name": "db.conf",
+          "sha256": "18f5384d58bcb1bba0bcd9e6a6781d1a6ac2cc280c330ecbab6cb7931b721552"
+        }
+      ]
+    }
+  ],
+  "deliveries": [
+    {
+      "record_id": "D1",
+      "delivery_id": "dlv-1",
+      "version": "v1",
+      "received_at": "2026-11-02T00:03:00Z",
+      "artifacts": [
+        {
+          "name": "db.conf",
+          "sha256": "4b68ab3847feda7d6c62c1fbcbeebfa35eab7351ed5e78f4ddadea5df64b8015"
+        }
+      ]
+    },
+    {
+      "record_id": "D2",
+      "delivery_id": "dlv-2",
+      "version": "v2",
+      "received_at": "2026-11-02T00:22:00Z",
+      "artifacts": [
+        {
+          "name": "db.conf",
+          "sha256": "18f5384d58bcb1bba0bcd9e6a6781d1a6ac2cc280c330ecbab6cb7931b721552"
+        }
+      ]
+    }
+  ],
+  "starts": [
+    {
+      "record_id": "S1",
+      "process": "dbsvc",
+      "started_at": "2026-11-02T00:10:00Z",
+      "stopped_at": null,
+      "params": {
+        "--config-version": "v1"
+      }
+    }
+  ],
+  "log_events": [],
+  "log_coverage": [
+    {
+      "record_id": "C1",
+      "process": "dbsvc",
+      "from": "2026-11-02T00:10:00Z",
+      "to": "2026-11-02T00:40:00Z",
+      "source": "file-log"
+    }
+  ],
+  "analysis_window": {
+    "from": "2026-11-02T00:00:00Z",
+    "to": "2026-11-02T00:40:00Z"
+  }
+}

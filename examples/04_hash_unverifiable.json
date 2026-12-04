@@ -1,0 +1,76 @@
+{
+  "host_id": "edge-04",
+  "releases": [
+    {
+      "record_id": "R1",
+      "version": "v1",
+      "effective_at": "2026-11-04T00:00:00Z",
+      "artifacts": [
+        {
+          "name": "edge.conf"
+        }
+      ]
+    },
+    {
+      "record_id": "R2",
+      "version": "v2",
+      "effective_at": "2026-11-04T00:20:00Z",
+      "artifacts": [
+        {
+          "name": "edge.conf"
+        }
+      ]
+    }
+  ],
+  "deliveries": [
+    {
+      "record_id": "D1",
+      "delivery_id": "dlv-1",
+      "version": "v2",
+      "received_at": "2026-11-04T00:25:00Z",
+      "artifacts": [
+        {
+          "name": "edge.conf"
+        }
+      ]
+    }
+  ],
+  "starts": [
+    {
+      "record_id": "S1",
+      "process": "edge",
+      "started_at": "2026-11-04T00:05:00Z",
+      "stopped_at": null,
+      "params": {}
+    }
+  ],
+  "log_events": [
+    {
+      "record_id": "E1",
+      "at": "2026-11-04T00:06:00Z",
+      "process": "edge",
+      "kind": "loaded",
+      "name": "edge.conf"
+    },
+    {
+      "record_id": "E2",
+      "at": "2026-11-04T00:30:00Z",
+      "process": "edge",
+      "kind": "loaded",
+      "name": "edge.conf"
+    }
+  ],
+  "log_coverage": [
+    {
+      "record_id": "C1",
+      "process": "edge",
+      "from": "2026-11-04T00:05:00Z",
+      "to": "2026-11-04T00:40:00Z",
+      "source": "journald"
+    }
+  ],
+  "analysis_window": {
+    "from": "2026-11-04T00:00:00Z",
+    "to": "2026-11-04T00:40:00Z"
+  }
+}

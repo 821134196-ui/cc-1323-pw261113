@@ -1,0 +1,127 @@
+{
+  "host_id": "web-01",
+  "releases": [
+    {
+      "record_id": "R1",
+      "version": "v1",
+      "effective_at": "2026-11-01T00:00:00Z",
+      "artifacts": [
+        {
+          "name": "app.conf",
+          "sha256": "559aead08264d5795d3909718cdd05abd49572e84fe55590eef31a88a08fdffd"
+        }
+      ]
+    },
+    {
+      "record_id": "R2",
+      "version": "v2",
+      "effective_at": "2026-11-01T00:10:00Z",
+      "artifacts": [
+        {
+          "name": "app.conf",
+          "sha256": "df7e70e5021544f4834bbee64a9e3789febc4be81470df629cad6ddb03320a5c"
+        }
+      ]
+    },
+    {
+      "record_id": "R3",
+      "version": "v3",
+      "effective_at": "2026-11-01T00:30:00Z",
+      "artifacts": [
+        {
+          "name": "app.conf",
+          "sha256": "6b23c0d5f35d1b11f9b683f0b0a617355deb11277d91ae091d399c655b87940d"
+        }
+      ]
+    },
+    {
+      "record_id": "R4",
+      "version": "v4",
+      "effective_at": "2026-11-01T00:40:00Z",
+      "artifacts": [
+        {
+          "name": "app.conf",
+          "sha256": "c8361f9b468e68c86da024270e0949ce139cb704b8d7cce586681b99f3a7ea56"
+        }
+      ]
+    }
+  ],
+  "deliveries": [
+    {
+      "record_id": "D1",
+      "delivery_id": "dlv-1",
+      "version": "v1",
+      "received_at": "2026-11-01T00:02:00Z",
+      "artifacts": [
+        {
+          "name": "app.conf",
+          "sha256": "559aead08264d5795d3909718cdd05abd49572e84fe55590eef31a88a08fdffd"
+        }
+      ]
+    },
+    {
+      "record_id": "D2",
+      "delivery_id": "dlv-2",
+      "version": "v2",
+      "received_at": "2026-11-01T00:12:00Z",
+      "artifacts": [
+        {
+          "name": "app.conf",
+          "sha256": "df7e70e5021544f4834bbee64a9e3789febc4be81470df629cad6ddb03320a5c"
+        }
+      ]
+    },
+    {
+      "record_id": "D4",
+      "delivery_id": "dlv-4",
+      "version": "v4",
+      "received_at": "2026-11-01T00:42:00Z",
+      "artifacts": [
+        {
+          "name": "app.conf",
+          "sha256": "c8361f9b468e68c86da024270e0949ce139cb704b8d7cce586681b99f3a7ea56"
+        }
+      ]
+    }
+  ],
+  "starts": [
+    {
+      "record_id": "S1",
+      "process": "svc",
+      "started_at": "2026-11-01T00:05:00Z",
+      "stopped_at": "2026-11-01T00:55:00Z",
+      "params": {}
+    }
+  ],
+  "log_events": [
+    {
+      "record_id": "E1",
+      "at": "2026-11-01T00:05:10Z",
+      "process": "svc",
+      "kind": "loaded",
+      "name": "app.conf",
+      "sha256": "559aead08264d5795d3909718cdd05abd49572e84fe55590eef31a88a08fdffd"
+    },
+    {
+      "record_id": "E2",
+      "at": "2026-11-01T00:15:00Z",
+      "process": "svc",
+      "kind": "loaded",
+      "name": "app.conf",
+      "sha256": "df7e70e5021544f4834bbee64a9e3789febc4be81470df629cad6ddb03320a5c"
+    }
+  ],
+  "log_coverage": [
+    {
+      "record_id": "C1",
+      "process": "svc",
+      "from": "2026-11-01T00:05:00Z",
+      "to": "2026-11-01T00:25:00Z",
+      "source": "journald-segment-1"
+    }
+  ],
+  "analysis_window": {
+    "from": "2026-11-01T00:00:00Z",
+    "to": "2026-11-01T01:00:00Z"
+  }
+}
